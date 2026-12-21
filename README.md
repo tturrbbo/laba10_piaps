@@ -16,9 +16,6 @@ java Main
 В Windows PowerShell команда `javac` принимает шаблон `*.java`, когда файлы находятся в текущем каталоге. В меню выберите пункт от 0 до 13 и следуйте подсказкам. Даты вводятся в формате `yyyy-MM-dd`.
 
 ## UML-диаграммы
-
-Проекты Visual Paradigm: [до реверс-инжиниринга](uml/lab10_4_before.vpp) и [после](uml/lab10_4_after.vpp).
-
 ### Диаграмма вариантов использования
 
 ![Use Case Diagram](screenshots/диаграммы/use-case%20diagram.png)
